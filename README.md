@@ -1,3 +1,5 @@
+> **Discontinued:** this is PowMCP's contribution fork, archived for history. PowMCP's hosted service was discontinued on 2026-12-08.
+
 # Agent Finder Catalog
 
 The public catalog of augments (skills, MCP servers, and other agentic resources) discoverable by [GitHub Copilot's agent finder](https://github.com/agentfinder). This repository is the community-editable registry that powers agent finder's search results.
